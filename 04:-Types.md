@@ -21,8 +21,7 @@ class BlogPage(Page):
     author = models.CharField(max_length=255)
     
     graphql_fields = [
+        GraphQLString("author"),
     ]
-
-
 ```
 
