@@ -1,5 +1,3 @@
-# Basic Demo
-
 Grapple works by iterating over all the models in your project and if it
 detects a `graphql_fields` field then it builds a GraphQL type based on
 the structure defined in the list.
