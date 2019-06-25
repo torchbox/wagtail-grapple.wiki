@@ -11,7 +11,7 @@ create your own using [Graphene](https://github.com/graphql-python/graphene) (Gr
 ### String
 A basic field type is string. Commonly used for CharField, TextField, UrlField or any other Django field that returns a string as it's value.
 
-`grapple.types.GraphQLString`
+`grapple.models.GraphQLString`
 
 ```
 ...
